@@ -1,6 +1,6 @@
 <h1 align="center">Hey 👋What's Up?</h1>
 
-<b>Hope you're doing well</b>. My name is Ivan Martin and I have 5 years of Software Quality Engineer where my prior experience comes from automating frameworks from scratch to test ML algorithms, AI tools built in-house, Frontend and, Backend scenarios. 😉
+<b>Hope you're doing well</b>. My name is Ivan Martin and I have 5 years of experience as a Software Quality Engineer where my prior experience comes from automating frameworks from scratch to test ML algorithms, AI tools built in-house, Frontend and, Backend scenarios. 😉
 
 ###
 
@@ -47,6 +47,3 @@
 
 ###
 
-picture
-
-###
